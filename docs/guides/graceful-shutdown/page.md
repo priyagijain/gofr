@@ -14,7 +14,7 @@ GoFr listens for `SIGINT` and `SIGTERM` and, on either signal, runs `App.Shutdow
 
 ## When to use
 
-Every production GoFr deployment on Kubernetes should be configured for graceful shutdown. Without it, rolling updates and node drains return 502/504s for any request that is mid-flight when a pod is terminated, and Pub/Sub consumers can lose un-committed messages.
+Every production GoFr deployment on Kubernetes should be configured for graceful shutdown. Without it, rolling updates and node drains return 502/504s for any request that is mid-flight when a pod is terminated, and Pub/Sub consumers can lose uncommitted messages.
 
 ## How GoFr handles signals
 
